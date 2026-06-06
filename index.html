@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter-container">
+        <h1>Temp Converter</h1>
+        
+        <!-- Celsius Input -->
+        <div class="input-group">
+            <label for="celsius">Celsius</label>
+            <div class="input-wrapper">
+                <input type="number" id="celsius" placeholder="Enter temperature..." step="any" autofocus>
+                <span class="unit-badge">°C</span>
+            </div>
+        </div>
+
+        <!-- Fahrenheit Output -->
+        <div class="input-group">
+            <label for="fahrenheit">Fahrenheit</label>
+            <div class="input-wrapper">
+                <input type="number" id="fahrenheit" placeholder="Result..." step="any">
+                <span class="unit-badge">°F</span>
+            </div>
+        </div>
+
+        <!-- Kelvin Output -->
+        <div class="input-group">
+            <label for="kelvin">Kelvin</label>
+            <div class="input-wrapper">
+                <input type="number" id="kelvin" placeholder="Result..." step="any">
+                <span class="unit-badge">K</span>
+            </div>
+        </div>
+
+        <div class="info-text">Type in any field for instant bidirectional conversion</div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
